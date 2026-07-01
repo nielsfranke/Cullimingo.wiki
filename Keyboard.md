@@ -9,10 +9,11 @@ opens an in-app cheat sheet at any time.
 | Keys | Action |
 | --- | --- |
 | `1` `2` `3` `4` `5` | rate 1–5 stars |
-| `Backspace` / `Delete` | clear the rating |
+| `0` / `Delete` | clear the rating |
 | `P` | pick |
 | `X` | reject |
-| `6` `7` `8` `9` `0` | colour label: red / yellow / green / blue / purple |
+| `6` `7` `8` `9` | colour label: red / yellow / green / blue |
+| `Backspace` | colour label: purple |
 
 ## Navigate & select
 
@@ -50,24 +51,10 @@ opens an in-app cheat sheet at any time.
 > Some marking shortcuts are also available inside the loupe and compare views,
 > so you can keep rating without returning to the grid.
 
-## Presets
+## Familiar by default
 
-Coming from another culler? Open the shortcut editor (**Settings → keyboard
-shortcuts**) and pick a **Preset** — Cullimingo remaps the keys that differ so
-your muscle memory carries over. Every single key stays rebindable afterwards.
-
-| | Lightroom | Capture One |
-|---|---|---|
-| Rating 1–5 | `1`–`5` | `1`–`5` |
-| Clear rating | `0` | `0` |
-| Pick / reject | `P` / `X` | `P` / `X` *(Capture One has no flags)* |
-| Colour red / yellow / green | `6` / `7` / `8` | numpad `−` / `*` / `+` |
-| Colour blue | `9` | `9` |
-| Colour purple | `Backspace` | `Backspace` |
-| Loupe | `E` | `F` |
-| Compare | `C` | `C` |
-
-Cullimingo's own defaults already mirror Lightroom, so the Lightroom preset only
-nudges a couple of keys. Capture One is deliberately leaner — no pick/reject
-flags, no blue/purple colour tag and no loupe/compare — so those actions keep
-Cullimingo's own keys.
+There are no per-app presets to load: the defaults **are** the culling keymap
+you already know from Photo Mechanic, Lightroom and Capture One — `1`–`5` to
+rate, `0` to clear, `P` / `X` to pick / reject, `6`–`9` for colours. Nothing to
+relearn. And if you do want to change something, every key above is rebindable
+in **Settings → keyboard shortcuts**.

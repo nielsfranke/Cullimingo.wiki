@@ -17,7 +17,8 @@ get through thousands of frames and keep the keepers, fast.
    button). Each folder opens as its own tab. Thumbnails decode in the
    background — the grid never blocks while it fills in.
 2. **Rate, flag and colour** with the keyboard as you arrow through the grid:
-   `1`–`5` for stars, `P` / `X` for pick / reject, `6`–`0` for colour labels.
+   `1`–`5` for stars, `0` to clear, `P` / `X` for pick / reject, `6`–`9` for
+   colour labels.
    Marks persist instantly. See [Keyboard](Keyboard) for the full map.
 3. **Look closer** — `Enter` / `F` opens the full-screen **loupe** (zoom, pan,
    neighbour prefetch); `C` opens a **compare** view for 2-up / n-up decisions;
