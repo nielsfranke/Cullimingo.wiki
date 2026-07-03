@@ -45,9 +45,9 @@ get through thousands of frames and keep the keepers, fast.
   Lightroom; re-sync adopts external edits and flags conflicts. See
   [RAW & interop](RAW-and-Interop).
 - **Captioning for journalists**: a full IPTC Core editor (single photo or
-  batch), saved templates with named snapshots, Photo-Mechanic-style
-  `=code=` replacements and multi-field "hot codes", IPTC Subject
-  Code / Media Topics, and offline GPS→city reverse geocoding. See
+  batch), saved templates with named snapshots, `=code=` replacements and
+  multi-field "hot codes", IPTC Subject Code / Media Topics, and offline
+  GPS→city reverse geocoding. See
   [Captioning & delivery](Captioning-and-Delivery).
 - **Wire delivery**: export straight to an FTP / FTPS / SFTP server, not just
   a local folder — saved servers, live connection test, retry-on-failure. See
