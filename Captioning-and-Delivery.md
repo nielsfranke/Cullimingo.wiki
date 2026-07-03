@@ -1,9 +1,9 @@
 # Captioning & delivery
 
 Built for photojournalists and sports shooters: caption, credit and transmit a
-full card in seconds, the way Photo Mechanic's template + variables +
-code-replacements workflow does — but in one panel, with a live preview,
-instead of split across external tab-separated files.
+full card in seconds with a template + variables + code-replacements
+workflow — in one panel, with a live preview, instead of split across
+external tab-separated files.
 
 ## The IPTC editor (`M`)
 
@@ -31,10 +31,10 @@ The inspector's IPTC section is also inline-editable — click a value, or use
 - **Variables**: `{year}` `{month}` `{day}` `{date}` `{time}` `{filename}`
   `{name}` `{ext}` `{camera}` `{lens}` `{seq}` — expand per photo from EXIF,
   falling back to today's date if there's none.
-- **Code replacements**: Photo-Mechanic-style `=code=` tokens (with `#n`
-  alternates and a configurable delimiter), edited in-app in the **Code
-  table** dialog with a live expansion preview — no external file to manage.
-  A PM code-table file can be imported directly.
+- **Code replacements**: `=code=` tokens (with `#n` alternates and a
+  configurable delimiter), edited in-app in the **Code table** dialog with a
+  live expansion preview — no external file to manage. A compatible
+  tab-separated code-table file can be imported directly.
 - **Hot codes** (Settings → *Hot codes*): one code that fills *several*
   fields at once — a venue block, a customer's credit line, etc. Type its
   `=code=` into any field in the `M` editor and it strips the token and

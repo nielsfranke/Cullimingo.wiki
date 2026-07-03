@@ -64,8 +64,8 @@ opens an in-app cheat sheet at any time.
 
 ## Familiar by default
 
-There are no per-app presets to load: the defaults **are** the culling keymap
-you already know from Photo Mechanic, Lightroom and Capture One — `1`–`5` to
-rate, `0` to clear, `P` / `X` to pick / reject, `6`–`9` for colours. Nothing to
-relearn. And if you do want to change something, every key above is rebindable
-in **Settings → keyboard shortcuts**.
+There are no per-app presets to load: the defaults **are** the de-facto
+culling keymap — `1`–`5` to rate, `0` to clear, `P` / `X` to pick / reject,
+`6`–`9` for colours. Nothing to relearn. And if you do want to change
+something, every key above is rebindable in **Settings → keyboard
+shortcuts**.

@@ -1,7 +1,7 @@
 # Cullimingo — user guide
 
-**Cullimingo** is a fast, open-source, cross-platform **photo-culling** app in
-the spirit of Photo Mechanic. The job is simple and the whole app is built
+**Cullimingo** is a fast, open-source, cross-platform **photo-culling** app
+for professional workflows. The job is simple and the whole app is built
 around doing it quickly: **ingest → cull → filter → export → hand off.**
 
 A flamingo is nature's culler — a *filter feeder* that pumps in huge volumes,
@@ -35,7 +35,7 @@ get through thousands of frames and keep the keepers, fast.
 
 ## What's in the box
 
-- Virtualized, Aftershoot-style dark grid with multi-select, batch marking, a
+- Virtualized, dense dark grid with multi-select, batch marking, a
   right-click palette and multi-folder tabs.
 - Full-screen loupe and a 2-up / n-up compare view, both keyboard-cullable.
 - Real filtering + saved selections + find-by-filename.
