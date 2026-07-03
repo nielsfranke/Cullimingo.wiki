@@ -4,6 +4,7 @@
 - [Keyboard](Keyboard)
 - [Screenshots](Screenshots)
 - [RAW & interop](RAW-and-Interop)
+- [Captioning & delivery](Captioning-and-Delivery)
 - [Development](Development)
 
 ---

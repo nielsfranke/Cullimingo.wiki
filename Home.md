@@ -44,6 +44,14 @@ get through thousands of frames and keep the keepers, fast.
 - **XMP interop**: rating + colour + keywords round-trip with Capture One and
   Lightroom; re-sync adopts external edits and flags conflicts. See
   [RAW & interop](RAW-and-Interop).
+- **Captioning for journalists**: a full IPTC Core editor (single photo or
+  batch), saved templates with named snapshots, Photo-Mechanic-style
+  `=code=` replacements and multi-field "hot codes", IPTC Subject
+  Code / Media Topics, and offline GPS→city reverse geocoding. See
+  [Captioning & delivery](Captioning-and-Delivery).
+- **Wire delivery**: export straight to an FTP / FTPS / SFTP server, not just
+  a local folder — saved servers, live connection test, retry-on-failure. See
+  [Captioning & delivery](Captioning-and-Delivery).
 - Metadata inspector, burst & duplicate grouping (perceptual-hash "find
   similar"), RAW+JPEG pairing, configurable shortcuts, performance presets, an
   in-app log viewer and reopen-last-folders.
@@ -53,6 +61,7 @@ get through thousands of frames and keep the keepers, fast.
 - 🖼️ [Screenshots](Screenshots) — grid, loupe, compare, inspector
 - ⌨️ [Keyboard](Keyboard) — the full keyboard map
 - 🎞️ [RAW & interop](RAW-and-Interop) — LibRaw, libvips and XMP
+- ✍️ [Captioning & delivery](Captioning-and-Delivery) — IPTC templates, hot codes, wire transmission
 - 🛠️ [Development](Development) — build and run from source
 - 🏗️ [Architecture](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/ARCHITECTURE.md)
   · 🗺️ [Build plan](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/BUILD_PLAN.md)

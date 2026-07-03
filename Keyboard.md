@@ -36,6 +36,15 @@ opens an in-app cheat sheet at any time.
 | `K` | edit keywords |
 | `Esc` | close the current view |
 
+## Metadata & organizing
+
+| Keys | Action |
+| --- | --- |
+| `M` | open the IPTC metadata editor (single photo or batch) |
+| `T` | stamp the active metadata template onto the selection |
+| `R` | rename the selection in place |
+| `,` / `.` | rotate left / right 90° |
+
 ## Files & commands
 
 | Keys | Action |
@@ -43,8 +52,10 @@ opens an in-app cheat sheet at any time.
 | `⌘/Ctrl-O` | open a folder |
 | `⌘/Ctrl-T` | new tab |
 | `⌘/Ctrl-W` | close tab |
+| `⌘/Ctrl-A` | select all |
 | `⌘/Ctrl-F` | find by filename list |
 | `⌘/Ctrl-S` | export |
+| `⌘/Ctrl-E` | send to primary editor |
 | `⌘/Ctrl-R` | refresh the folder |
 | `?` | shortcuts cheat sheet |
 
