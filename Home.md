@@ -31,7 +31,7 @@ get through thousands of frames and keep the keepers, fast.
    while it runs**. RAW exports use the embedded preview.
 6. **Hand off** — drag the originals straight to Finder, or send to / pull
    client ratings back from a
-   [ContactSheet](https://forgejo.nielsbox.cc/niels/ContactSheet) gallery.
+   [ContactSheet](https://github.com/nielsfranke/contactsheet) gallery.
 
 ## What's in the box
 
@@ -63,5 +63,5 @@ get through thousands of frames and keep the keepers, fast.
 - 🎞️ [RAW & interop](RAW-and-Interop) — LibRaw, libvips and XMP
 - ✍️ [Captioning & delivery](Captioning-and-Delivery) — IPTC templates, hot codes, wire transmission
 - 🛠️ [Development](Development) — build and run from source
-- 🏗️ [Architecture](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/ARCHITECTURE.md)
-  · 🗺️ [Build plan](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/BUILD_PLAN.md)
+- 🏗️ [Architecture](https://github.com/nielsfranke/Cullimingo/blob/main/ARCHITECTURE.md)
+  · 🗺️ [Build plan](https://github.com/nielsfranke/Cullimingo/blob/main/BUILD_PLAN.md)

@@ -59,7 +59,7 @@ flutter build macos      # or: flutter build linux
 Linux release builds also need the native libs (LibRaw/libvips/libheif)
 bundled into the app — `tool/bundle_linux.sh`, then optionally
 `tool/build_appimage.sh` to package an AppImage. macOS has the equivalent
-`tool/bundle_macos.sh`. See [Distribution](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/DISTRIBUTION.md).
+`tool/bundle_macos.sh`. See [Distribution](https://github.com/nielsfranke/Cullimingo/blob/main/DISTRIBUTION.md).
 
 The bundled GeoNames gazetteer (reverse geocoding) and IPTC Media Topics list
 (Subject Code autocomplete) are pre-generated into `assets/`; regenerate them
@@ -70,7 +70,7 @@ data changes.
 
 Feature-first + layered: `core/`, `features/<name>/{data,domain,presentation}`,
 `shared/`. See
-[ARCHITECTURE.md](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/ARCHITECTURE.md)
+[ARCHITECTURE.md](https://github.com/nielsfranke/Cullimingo/blob/main/ARCHITECTURE.md)
 for the full map and
-[BUILD_PLAN.md](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/BUILD_PLAN.md)
+[BUILD_PLAN.md](https://github.com/nielsfranke/Cullimingo/blob/main/BUILD_PLAN.md)
 for the phased plan and stack rationale.

@@ -9,6 +9,6 @@
 
 ---
 
-- [Repository](https://forgejo.nielsbox.cc/niels/Cullimingo)
-- [Architecture](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/ARCHITECTURE.md)
-- [Build plan](https://forgejo.nielsbox.cc/niels/Cullimingo/src/branch/main/BUILD_PLAN.md)
+- [Repository](https://github.com/nielsfranke/Cullimingo)
+- [Architecture](https://github.com/nielsfranke/Cullimingo/blob/main/ARCHITECTURE.md)
+- [Build plan](https://github.com/nielsfranke/Cullimingo/blob/main/BUILD_PLAN.md)

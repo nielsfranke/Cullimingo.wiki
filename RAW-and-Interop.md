@@ -39,7 +39,7 @@ rather than silently overwriting either side.
 
 - Drag originals straight to Finder.
 - Send to / pull client ratings back from a
-  [ContactSheet](https://forgejo.nielsbox.cc/niels/ContactSheet) gallery.
+  [ContactSheet](https://github.com/nielsfranke/contactsheet) gallery.
 
 > Export look ≠ Capture One / Lightroom look — Cullimingo writes the embedded
 > preview, not a developed render, so don't expect a colour match with your
