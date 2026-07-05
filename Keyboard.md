@@ -24,6 +24,7 @@ opens an in-app cheat sheet at any time.
 | ⌘/Ctrl-click | toggle a photo in the selection |
 | Shift-click | select a range |
 | `⌘/Ctrl-A` | select all |
+| `G` | expand the selection to its exposure bracket (all ±EV siblings) |
 
 ## Views
 

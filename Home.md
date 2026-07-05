@@ -24,11 +24,14 @@ get through thousands of frames and keep the keepers, fast.
    neighbour prefetch); `C` opens a **compare** view for 2-up / n-up decisions;
    `B` groups a burst.
 4. **Filter down** — the quick-filter bar filters live by rating, flag, colour,
-   keyworded or selected, each with a running count. Save named **selections**,
-   or `⌘F` to find by a pasted filename list (e.g. a Picdrop/CSV pick list).
+   keyworded or selected, each with a running count. Collapse **exposure
+   brackets** to one frame per stack to cut the grid down to the frames worth
+   deciding on. Save named **selections**, or `⌘F` to find by a pasted filename
+   list (e.g. a Picdrop/CSV pick list).
 5. **Export** — a non-modal background export (resize / quality / sharpen /
-   rename template / size cap) runs on an isolate pool so you can **keep culling
-   while it runs**. RAW exports use the embedded preview.
+   rename template / size cap), into one folder or beside each original, runs on
+   an isolate pool so you can **keep culling while it runs**. RAW exports use the
+   embedded preview.
 6. **Hand off** — drag the originals straight to Finder, or send to / pull
    client ratings back from a
    [ContactSheet](https://github.com/nielsfranke/contactsheet) gallery.
@@ -38,6 +41,10 @@ get through thousands of frames and keep the keepers, fast.
 - Virtualized, dense dark grid with multi-select, batch marking, a
   right-click palette and multi-folder tabs.
 - Full-screen loupe and a 2-up / n-up compare view, both keyboard-cullable.
+- **Exposure brackets** auto-detected from EXIF: collapse a bracket to one grid
+  cell (its reference frame, badged with the count), expand a selection to every
+  ±EV sibling with `G` so client picks re-attach their brackets before export,
+  and stack / unstack by hand — the decision round-trips via XMP.
 - Real filtering + saved selections + find-by-filename.
 - Verified (SHA-256) card **ingest** with a token-based rename template,
   dual-destination and auto card-detect.
