@@ -35,6 +35,17 @@ Embedded XMP inside the file is read too. A **re-sync** adopts edits made
 elsewhere and **flags conflicts** where your marks and the sidecar disagree,
 rather than silently overwriting either side.
 
+### Your other apps' data is safe
+
+Writing a mark **merges** into the sidecar instead of replacing it: only
+Cullimingo's own fields change, so Lightroom develop settings, crops, GPS and
+hierarchical keywords living in the same `.xmp` pass through untouched (and the
+write is atomic — temp file + rename). Reading is just as forgiving: ratings
+and labels written by exiftool or digiKam are picked up whether they're stored
+as XMP attributes or elements, and even when split across several
+`rdf:Description` blocks. A rotation made in Lightroom (`tiff:Orientation`) is
+adopted on the next sync rather than being overwritten.
+
 ## Hand-off
 
 - Drag originals straight to Finder.

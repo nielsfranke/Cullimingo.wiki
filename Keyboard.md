@@ -31,8 +31,9 @@ opens an in-app cheat sheet at any time.
 | Keys | Action |
 | --- | --- |
 | `Enter` / `F` | open the full-screen loupe |
-| `C` | open the compare view (2-up / n-up) |
-| `B` | group the current burst |
+| `[` / `]` | in the loupe: previous / next photo |
+| `C` | compare the selection (2-up / n-up) |
+| `B` | compare the focused photo's group (burst / bracket) |
 | `I` | toggle the metadata inspector |
 | `K` | edit keywords |
 | `Esc` | close the current view |
@@ -61,7 +62,9 @@ opens an in-app cheat sheet at any time.
 | `?` | shortcuts cheat sheet |
 
 > Some marking shortcuts are also available inside the loupe and compare views,
-> so you can keep rating without returning to the grid.
+> so you can keep rating without returning to the grid. The loupe's analysis
+> overlays (histogram, clipping, focus peaking), the filmstrip and the zoom
+> control are on-screen toolbar buttons, not keys.
 
 ## Familiar by default
 

@@ -23,8 +23,11 @@ without leaving the cull.
 
 ## Loupe
 
-Full-screen single-image view with zoom/pan and neighbour prefetch — rate,
-flag and colour without going back to the grid.
+Full-screen single-image view with zoom (Fit / 100% / slider), pan and
+neighbour prefetch — rate, flag and colour without going back to the grid.
+Analysis overlays (RGB histogram, highlight/shadow clipping and focus peaking)
+and the filmstrip toggle from the toolbar and stay on across photos and
+sessions until you turn them off.
 
 ![Loupe](https://raw.githubusercontent.com/nielsfranke/Cullimingo/main/docs/screenshots/02-loupe.jpg)
 
