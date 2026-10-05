@@ -7,17 +7,20 @@ photography.</sub>
 
 ## Ingest
 
-Verified (SHA-256) card import: pick the card, choose a destination (with an
-optional second backup copy), and set a rename template — every file is
-checksum-checked as it lands, so a copy is never silently corrupt.
+Verified (SHA-256) card import: pick the card, choose which shooting days to
+bring in (and whether to include the JPEGs), choose a destination (with an
+optional second backup copy, always read back) and set a rename template —
+every file is checksum-checked before it's published under its real name, so a
+copy is never silently corrupt or half-written.
 
 ![Ingest](https://raw.githubusercontent.com/nielsfranke/Cullimingo/main/docs/screenshots/08-ingest.jpg)
 
 ## Culling grid
 
-Rate, flag and colour a shoot straight from the keyboard. The quick-filter bar
-across the top shows live counts, and the full-width bar exports the current set
-without leaving the cull.
+Rate, flag and colour a shoot straight from the keyboard. The filter bar
+across the top searches filenames as you type and shows live counts; Grouping
+stacks exposure brackets into one cell (the badges in the top corner), and the
+Export button bottom right exports the current set without leaving the cull.
 
 ![Culling grid](https://raw.githubusercontent.com/nielsfranke/Cullimingo/main/docs/screenshots/01-cull-grid.jpg)
 
@@ -42,14 +45,14 @@ own rating, flag and colour controls.
 
 Perceptual-hash grouping catches near-duplicate frames and bursts. Grouped
 photos are badged with a group count and filter down to just the duplicates
-from the quick-filter bar, so you keep the best frame and drop the rest fast.
+from the Grouping menu, so you keep the best frame and drop the rest fast.
 
 ![Find similar](https://raw.githubusercontent.com/nielsfranke/Cullimingo/main/docs/screenshots/07-find-similar.jpg)
 
 ## Metadata inspector
 
-The collapsible inspector shows marks, camera/EXIF and image details for the
-focused photo alongside the grid.
+The collapsible inspector shows marks, IPTC captioning, camera/EXIF and image
+details for the focused photo alongside the grid.
 
 ![Metadata inspector](https://raw.githubusercontent.com/nielsfranke/Cullimingo/main/docs/screenshots/04-inspector.jpg)
 
