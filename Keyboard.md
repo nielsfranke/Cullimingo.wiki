@@ -32,7 +32,7 @@ opens an in-app cheat sheet at any time.
 | --- | --- |
 | `Enter` / `F` | open the full-screen loupe |
 | `[` / `]` | in the loupe: previous / next photo |
-| `Z` | in the loupe: toggle Fit / 100% at the mouse pointer (next release) |
+| `Z` | in the loupe: toggle Fit / 100% at the mouse pointer (since 1.8.0) |
 | `C` | compare the selection (2-up / n-up) |
 | `B` | compare the focused photo's group (burst / bracket) |
 | `I` | toggle the metadata inspector |
@@ -73,14 +73,14 @@ opens an in-app cheat sheet at any time.
 `Z` flips between Fit and 100% where the mouse points, for a quick focus check
 (like Photo Mechanic). 100% is 1:1 with the original file. It loads the full
 resolution straight away and stays 1:1 as you step through the shoot with
-`[` / `]`. *Coming in the next release.*
+`[` / `]`. Since 1.8.0.
 
 | Input | Action |
 | --- | --- |
 | `Z` | Fit ↔ 100% at the mouse pointer |
-| mouse wheel | pan up / down (next release; it zooms in 1.7.1) |
-| Shift + wheel | pan sideways (next release) |
-| ⌘/Ctrl + wheel | zoom at the pointer (next release) |
+| mouse wheel | pan up / down (since 1.8.0; before that it zoomed) |
+| Shift + wheel | pan sideways |
+| ⌘/Ctrl + wheel | zoom at the pointer |
 | drag | pan |
 | trackpad two-finger scroll / pinch | pan / zoom |
 
