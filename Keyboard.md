@@ -32,6 +32,7 @@ opens an in-app cheat sheet at any time.
 | --- | --- |
 | `Enter` / `F` | open the full-screen loupe |
 | `[` / `]` | in the loupe: previous / next photo |
+| `Z` | in the loupe: toggle Fit / 100% at the mouse pointer (next release) |
 | `C` | compare the selection (2-up / n-up) |
 | `B` | compare the focused photo's group (burst / bracket) |
 | `I` | toggle the metadata inspector |
@@ -63,8 +64,25 @@ opens an in-app cheat sheet at any time.
 
 > Some marking shortcuts are also available inside the loupe and compare views,
 > so you can keep rating without returning to the grid. The loupe's analysis
-> overlays (histogram, clipping, focus peaking), the filmstrip and the zoom
-> control are on-screen toolbar buttons, not keys.
+> overlays (histogram, clipping, focus peaking) and the filmstrip are on-screen
+> toolbar buttons, not keys; the toolbar also has Fit / 100% buttons and a zoom
+> slider.
+
+## Loupe zoom & pan
+
+`Z` flips between Fit and 100% where the mouse points, for a quick focus check
+(like Photo Mechanic). 100% is 1:1 with the original file. It loads the full
+resolution straight away and stays 1:1 as you step through the shoot with
+`[` / `]`. *Coming in the next release.*
+
+| Input | Action |
+| --- | --- |
+| `Z` | Fit ↔ 100% at the mouse pointer |
+| mouse wheel | pan up / down (next release; it zooms in 1.7.1) |
+| Shift + wheel | pan sideways (next release) |
+| ⌘/Ctrl + wheel | zoom at the pointer (next release) |
+| drag | pan |
+| trackpad two-finger scroll / pinch | pan / zoom |
 
 ## Familiar by default
 
