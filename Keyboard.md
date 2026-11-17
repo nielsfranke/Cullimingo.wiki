@@ -33,6 +33,10 @@ opens an in-app cheat sheet at any time.
 | `Enter` / `F` | open the full-screen loupe |
 | `[` / `]` | in the loupe: previous / next photo |
 | `Z` | in the loupe: toggle Fit / 100% at the mouse pointer (since 1.8.0) |
+| `H` | in the loupe: toggle the histogram (since 1.11.0) |
+| `J` | in the loupe: toggle the clipping warning (since 1.11.0) |
+| `E` | in the loupe: toggle focus peaking (since 1.11.0) |
+| `A` / `S` / `D` / `W` | in the loupe: zoom to Fit / 50% / 100% / 200% at the mouse pointer (since 1.11.0) |
 | `C` | compare the selection (2-up / n-up) |
 | `B` | compare the focused photo's group (burst / bracket) |
 | `I` | toggle the metadata inspector |
@@ -65,7 +69,7 @@ opens an in-app cheat sheet at any time.
 > Some marking shortcuts are also available inside the loupe and compare views,
 > so you can keep rating without returning to the grid. The loupe's analysis
 > overlays (histogram, clipping, focus peaking) and the filmstrip are on-screen
-> toolbar buttons, not keys; the toolbar also has Fit / 100% buttons and a zoom
+> toolbar buttons and, since 1.11.0, the rebindable `H` / `J` / `E` keys; the toolbar also has Fit / 50% / 100% / 200% buttons and a zoom
 > slider.
 
 ## Loupe zoom & pan
@@ -78,6 +82,7 @@ resolution straight away and stays 1:1 as you step through the shoot with
 | Input | Action |
 | --- | --- |
 | `Z` | Fit ↔ 100% at the mouse pointer |
+| `A` / `S` / `D` / `W` | Fit / 50% / 100% / 200% at the mouse pointer; the step carries over to the next photo (since 1.11.0) |
 | mouse wheel | pan up / down (since 1.8.0; before that it zoomed) |
 | Shift + wheel | pan sideways |
 | ⌘/Ctrl + wheel | zoom at the pointer |
