@@ -25,6 +25,7 @@ opens an in-app cheat sheet at any time.
 | Shift-click | select a range |
 | `⌘/Ctrl-A` | select all |
 | `G` | expand the selection to its exposure bracket (all ±EV siblings) |
+| `Esc` | in the grid: clear the selection (since 1.11.1) |
 
 ## Views
 
