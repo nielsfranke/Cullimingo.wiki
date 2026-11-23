@@ -62,7 +62,8 @@ user-edited.
 The export dialog's destination can be a **delivery server**, not just a
 local folder — configure one under Settings → *Delivery servers* (host,
 port, protocol, remote directory, credentials — passwords go to the OS
-secret store: Keychain on macOS, `libsecret` on Linux) with a live
+secret store: Keychain on macOS, `libsecret` on Linux, Credential Manager on
+Windows) with a live
 **Test connection** check. Export then reads "Export & upload N"; a floating
 job card tracks *Exporting* → *Uploading*. Uploads run over one connection
 (most agencies reject parallel logins), retry each file up to three times,
