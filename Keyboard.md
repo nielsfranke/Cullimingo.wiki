@@ -41,6 +41,8 @@ opens an in-app cheat sheet at any time.
 | `C` | compare the selection (2-up / n-up) |
 | `B` | compare the focused photo's group (burst / bracket) |
 | `V` | in the grid: cycle which files show: all / RAW only / JPEG only (since 1.15.0) |
+| `U` | in the grid: show RAW files only; press again to show all (since 1.16.2) |
+| `L` | in the grid: show JPEGs only; press again to show all (since 1.16.2). Works with *Hide JPEG* on, too |
 | `I` | toggle the metadata inspector |
 | `K` | edit keywords |
 | `Esc` | close the current view |
