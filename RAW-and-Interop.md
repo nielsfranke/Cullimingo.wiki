@@ -59,6 +59,11 @@ because otherwise Cullimingo never modifies your originals. In Lightroom,
 *Metadata → Read Metadata from Files* picks the marks up for photos that were
 already imported.
 
+For JPEGs you rated **before** turning the setting on, use **More → Write
+marks into JPEG files…** (since 1.16.1): it copies the marks of every marked
+JPEG in the folder into the file in one go, after asking. JPEGs without any
+mark are left alone, and running it twice changes nothing the second time.
+
 ## Hand-off
 
 - Drag originals straight to Finder.
