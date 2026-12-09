@@ -46,6 +46,19 @@ as XMP attributes or elements, and even when split across several
 `rdf:Description` blocks. A rotation made in Lightroom (`tiff:Orientation`) is
 adopted on the next sync rather than being overwritten.
 
+### JPEGs and Lightroom Classic
+
+Lightroom Classic reads `.xmp` sidecars only for RAW files; for a JPEG it
+reads just the metadata inside the file. Since 1.16.0, **Settings → JPEG
+metadata → Also write ratings, labels and keywords into JPEG files** makes
+Cullimingo update the XMP inside each JPEG you mark as well (the sidecar is
+still written). Only rating, colour label, pick/reject and keywords change:
+the image data is never re-compressed, and copyright, creator, location and
+every other field already in the file stay as they were. It's off by default,
+because otherwise Cullimingo never modifies your originals. In Lightroom,
+*Metadata → Read Metadata from Files* picks the marks up for photos that were
+already imported.
+
 ## Hand-off
 
 - Drag originals straight to Finder.
