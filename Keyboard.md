@@ -40,6 +40,7 @@ opens an in-app cheat sheet at any time.
 | `A` / `S` / `D` / `W` | in the loupe: zoom to Fit / 50% / 100% / 200% at the mouse pointer (since 1.11.0) |
 | `C` | compare the selection (2-up / n-up) |
 | `B` | compare the focused photo's group (burst / bracket) |
+| `V` | in the grid: cycle which files show: all / RAW only / JPEG only (since 1.15.0) |
 | `I` | toggle the metadata inspector |
 | `K` | edit keywords |
 | `Esc` | close the current view |
