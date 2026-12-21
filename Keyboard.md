@@ -25,6 +25,7 @@ opens an in-app cheat sheet at any time.
 | Shift-click | select a range |
 | `⌘/Ctrl-A` | select all |
 | `G` | expand the selection to its exposure bracket (all ±EV siblings) |
+| `O` | in the grid: stack exposure brackets (one cell per bracket, showing the 0 EV frame); press again to show every frame (since 1.20.0) |
 | `Esc` | in the grid: clear the selection (since 1.11.1) |
 
 ## Views
