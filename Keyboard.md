@@ -20,6 +20,8 @@ opens an in-app cheat sheet at any time.
 | Keys | Action |
 | --- | --- |
 | arrows | move the focus around the grid |
+| `Home` / `End` | first / last photo, also in the loupe and the compare view (since 1.22.0) |
+| `Page Up` / `Page Down` | one screen up / down; in the loupe: previous / next photo (since 1.23.0) |
 | `Space` | select / deselect the focused photo |
 | ⌘/Ctrl-click | toggle a photo in the selection |
 | Shift-click | select a range |
@@ -27,6 +29,8 @@ opens an in-app cheat sheet at any time.
 | `G` | expand the selection to its exposure bracket (all ±EV siblings) |
 | `O` | in the grid: stack exposure brackets (one cell per bracket, showing the 0 EV frame); press again to show every frame (since 1.20.0) |
 | `Esc` | in the grid: clear the selection (since 1.11.1) |
+| `Tab` / `Enter` | in the filename search: keep the search and go back to the grid (`Tab` since 1.23.0) |
+| `Esc` | in the filename search: clear it and go back to the grid (since 1.22.0) |
 
 ## Views
 
