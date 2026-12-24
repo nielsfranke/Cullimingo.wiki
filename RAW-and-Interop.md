@@ -8,7 +8,7 @@ RAW file, using **LibRaw** through C/C++ FFI (no Rust). That preview is what you
 see in the grid and loupe, and what a RAW **export** writes out.
 
 Thumbnails are decoded and resized off the UI isolate through **libvips**, into
-a two-tier disk cache keyed by content hash + mtime + orientation. The UI
+a two-tier disk cache keyed by path, file size and modification time. The UI
 isolate never blocks on decode.
 
 Both libraries are loaded at runtime (`libraw`, `libvips`), preferring copies
@@ -63,6 +63,38 @@ For JPEGs you rated **before** turning the setting on, use **More → Write
 marks into JPEG files…** (since 1.16.1): it copies the marks of every marked
 JPEG in the folder into the file in one go, after asking. JPEGs without any
 mark are left alone, and running it twice changes nothing the second time.
+
+## darktable
+
+**Share your marks.** Turn on **Settings → darktable → Write sidecars the way
+darktable reads them** (since 1.17.0, off by default). Marks then go to
+`IMG_0001.CR2.xmp`, the name darktable looks for, instead of `IMG_0001.xmp`. A
+reject is saved as rating −1 and colour labels as darktable labels, so darktable
+shows your stars, rejects and colours when it imports the folder. Picks stay
+private to Cullimingo.
+
+To load changed marks into an *existing* darktable library, enable
+[checking for updated XMP files on startup](https://docs.darktable.org/usermanual/5.8/en/overview/sidecar-files/sidecar/)
+in darktable and accept the updates.
+
+**See darktable's edits** (since 1.19.0). Open the folder, or refresh it with
+`Ctrl+R` / `⌘R` after working in darktable:
+
+- `dt ✓`: the original's XMP reports a darktable edit.
+- `dt ?`: the history is inconclusive.
+- `+N`: the photo has N darktable duplicates. Click it in the grid, loupe or
+  inspector to rate, flag or label each one. This saves directly to the numbered
+  XMP files.
+
+Previews don't render darktable edits, and grid shortcuts and filters still
+apply to the original. Remove individual duplicates in darktable.
+
+**Clean up leftovers** (since 1.21.0). If you deleted an original, **More → Find
+orphaned XMP files…** checks the open folder for files like `IMG.CR2.xmp` and
+`IMG_01.CR2.xmp` without a photo. It follows the subfolder setting and works
+even when no photos remain. You can copy each path or reveal the XMP in your
+file manager. The photo may still be in the Trash or in `_Rejected`. The check
+leaves all files untouched and skips ambiguous names like `IMG.xmp`.
 
 ## Hand-off
 
